@@ -1,0 +1,11 @@
+# Python specific ignores
+__pycache__/
+*.pyc
+*.pyd
+
+# Virtual Environment
+venv/
+.venv/
+
+# VS Code specific files (optional)
+.vscode/
